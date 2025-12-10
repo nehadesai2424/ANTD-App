@@ -1,3 +1,10 @@
+# 📘 Ant Design UI — Project Overview
+
+This project is a React + Vite application built entirely with **Ant Design (AntD)** components.  
+The goal is to demonstrate how to build a clean, modern dashboard UI using only Ant Design’s **layout, forms, tables, modals, popconfirm, tags, typography, and theming system**.
+
+---
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
